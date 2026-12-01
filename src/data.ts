@@ -94,7 +94,7 @@ export const projects: Project[] = [
 // ─── Links ────────────────────────────────────────────────────────────────────
 
 export const links = {
-  resume: 'https://drive.google.com/file/d/1WiYnrRyobiGBmqPKVpAFhqoN7FGkTtXf/view?usp=sharing',
+  resume: 'https://drive.google.com/file/d/1YiJQEelfhKIm589g_KTW1JQsqFNP1JdI/view?usp=drive_link',
   linkedin: 'https://www.linkedin.com/in/krish-aggarwal-8854a2316/',
   github: 'https://github.com/powerxranger',
   email: 'mailto:aggarwalkrish28@gmail.com',
