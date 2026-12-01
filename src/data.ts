@@ -1,4 +1,4 @@
-import { Wand2, ShieldAlert, Building2 } from 'lucide-react'
+import { Wand2, ShieldAlert, Building2, Route } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
 // ─── Experience ────────────────────────────────────────────────────────────────
@@ -18,7 +18,7 @@ export const experience: ExperienceItem[] = [
     icon: Building2,
     company: 'Researchspace',
     role: 'Software Engineering Intern',
-    period: 'May 2025 – Aug 2025',
+    period: 'May 2026 – Aug 2026',
     location: 'Bangalore, India (Remote)',
     tech: ['LLMs', 'RAG', 'Python', 'FastAPI', 'React', 'TypeScript', 'TTS', 'WebVTT'],
     bullets: [
@@ -44,6 +44,20 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    icon: Route,
+    title: 'Roamly AI',
+    subtitle: 'AI Travel Planner',
+    bullets: [
+      'Built a {multi-agent travel planner} with LangGraph and FastAPI, using semantic intent routing to generate full travel plans, answer quick questions, or enforce scope guardrails.',
+      'Ran flight, hotel, and weather agents {in parallel} via Tavily Search and OpenWeather MCP, cutting research latency while validating live data with Pydantic schemas.',
+      'Designed an automated fallback chain from {DeepSeek → Gemini → Groq} with zero-delay failover, hard request timeouts, and per-agent token caps for reliable multi-step workflows.',
+      'Streamed live agent progress to a React UI via {FastAPI Server-Sent Events (SSE)}, displaying real-time step-by-step status across services deployed on Render and Vercel.',
+    ],
+    tags: ['LangGraph', 'FastAPI', 'MCP', 'Pydantic', 'React', 'Vite'],
+    github: 'https://github.com/powerxranger/roamly-ai',
+    demo: 'https://roamly-frontend-eight.vercel.app/',
+  },
   {
     icon: Wand2,
     title: 'Picasso AI',
@@ -85,8 +99,8 @@ export const techCategories: TechCategory[] = [
     items: ['C++', 'Python', 'JavaScript', 'TypeScript', 'SQL', 'HTML / CSS'],
   },
   {
-    label: 'AI & ML',
-    items: ['LLMs', 'RAG', 'TTS', 'Flux AI', 'Prompt Engineering', 'Semantic Search', 'BM25'],
+    label: 'AI & Agents',
+    items: ['LLMs', 'RAG', 'LangGraph', 'Multi-Agent Systems', 'MCP', 'Prompt Engineering', 'TTS', 'Flux AI', 'Semantic Search', 'BM25'],
   },
   {
     label: 'Frontend',
@@ -94,11 +108,11 @@ export const techCategories: TechCategory[] = [
   },
   {
     label: 'Backend',
-    items: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs'],
+    items: ['Node.js', 'Express.js', 'FastAPI', 'Pydantic', 'REST APIs'],
   },
   {
     label: 'Databases & Tools',
-    items: ['MongoDB', 'SQLite', 'Cloudinary', 'Git', 'GitHub', 'Vercel', 'Render'],
+    items: ['MongoDB', 'SQLite', 'Cloudinary', 'SSE', 'OpenWeather API', 'Git', 'GitHub', 'Vercel', 'Render'],
   },
   {
     label: 'Core CS',
